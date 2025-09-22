@@ -1,0 +1,6 @@
+{
+  "input": "/home/jbede/lab-data-workflow-workshop/demo_dataset/data/input.csv",
+  "output": "/home/jbede/lab-data-workflow-workshop/demo_dataset/outputs/processed.csv",
+  "seed": 42,
+  "timestamp": "2025-09-22T21:16:32.791363Z"
+}
